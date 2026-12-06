@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Syllabar app icon master, concept C "rising bars" (owner choice 2026-11-23).
+       108-unit Android adaptive canvas; visible 72 (18-90); mark inside the 66-unit safe circle.
+       iOS, legacy Android and Play exports crop the central 80 units (14-94). Created by Claude for the owner. -->
+  <rect width="108" height="108" fill="#3F5FD8"/>
+  <g fill="#FFFFFF">
+    <rect x="33" y="55" width="12" height="22" rx="6"/>
+    <rect x="48" y="43" width="12" height="34" rx="6"/>
+    <rect x="63" y="31" width="12" height="46" rx="6"/>
+  </g>
+</svg>
